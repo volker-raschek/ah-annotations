@@ -20,7 +20,7 @@ steps:
   - uses: actions/checkout@v7.0.1
     with:
       fetch-depth: 0
-  - uses: volker.raschek/ah-annotations@v0.2.5
+  - uses: volker.raschek/ah-annotations@v0.2.6
 ```
 
 ### Explicit tags
@@ -32,7 +32,7 @@ steps:
   - uses: actions/checkout@v7.0.1
     with:
       fetch-depth: 0
-  - uses: volker.raschek/ah-annotations@v0.2.5
+  - uses: volker.raschek/ah-annotations@v0.2.6
     with:
       old-tag: v1.0.0
       new-tag: v2.0.0
